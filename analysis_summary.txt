@@ -1,0 +1,39 @@
+URBAN PULSE - DATA ANALYSIS
+Total Requests: 10000
+
+Top Complaint Types:
+complaint_type
+Illegal Parking            2455
+Noise - Residential         839
+Heat/Hot Water              821
+Blocked Driveway            456
+Abandoned Vehicle           348
+Unsanitary Condition        338
+Noise - Street/Sidewalk     234
+Dirty Condition             210
+Noise                       204
+Street Condition            203
+
+Requests by Borough:
+borough
+BROOKLYN         3645
+QUEENS           2161
+MANHATTAN        2007
+BRONX            1808
+STATEN ISLAND     366
+Unspecified        13
+
+Requests by Agency:
+agency
+NYPD     4733
+HPD      2185
+DSNY      841
+DOT       582
+DEP       466
+DHS       304
+DOB       268
+DOHMH     215
+DPR       182
+TLC       132
+
+Average Resolution Time: 1.95 hours
